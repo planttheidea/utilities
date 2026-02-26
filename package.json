@@ -23,13 +23,13 @@
     "html-webpack-plugin": "^3.2.0",
     "in-publish": "^2.0.0",
     "nyc": "^12.0.2",
-    "rollup": "^0.61.2",
+    "rollup": "^2.79.2",
     "rollup-plugin-babel": "^3.0.5",
     "rollup-plugin-node-resolve": "^3.3.0",
     "sinon": "^6.0.1",
     "webpack": "^4.12.1",
     "webpack-cli": "^3.0.8",
-    "webpack-dev-server": "^3.1.4"
+    "webpack-dev-server": "^5.2.1"
   },
   "homepage": "https://github.com/planttheidea/utilities#readme",
   "license": "MIT",
